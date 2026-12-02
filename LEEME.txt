@@ -1,0 +1,3 @@
+Opcional: pon aquí tu archivo de audio con el nombre exacto  cancion.mp3
+Si existe, la canción suena completa al abrir el libro.
+Si no existe, se muestra el reproductor de Deezer (hay que darle play).

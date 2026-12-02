@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Los buenos momentos contigo, mi amor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Reproductor fuera del libro -->
+  <div class="player" id="player">
+    <div class="player-head"><span class="eq"><i></i><i></i><i></i></span> Reproduciendo</div>
+    <div class="player-title">HASTA LA MUERTE · Eslabon Armado</div>
+
+    <!-- Si existe music/cancion.mp3 se usa este reproductor -->
+    <div class="player-local" id="playerLocal" hidden>
+      <button id="playBtn" type="button" aria-label="Reproducir o pausar">▶</button>
+    </div>
+
+    <!-- Si no, se muestra el widget oficial de Deezer -->
+    <iframe id="deezer" title="Deezer"
+      src="https://widget.deezer.com/widget/dark/track/1738498077"
+      width="100%" height="92" frameborder="0" allow="encrypted-media; clipboard-write"></iframe>
+  </div>
+  <audio id="audio" src="music/cancion.mp3" loop preload="auto"></audio>
+
+  <main class="stage">
+    <div class="book" id="book">
+      <div class="leaves" id="leaves"></div>
+      <div class="back-cover"></div>
+    </div>
+
+    <div class="controls">
+      <button id="prev" type="button">← Anterior</button>
+      <span id="counter"></span>
+      <button id="next" type="button">Siguiente →</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
