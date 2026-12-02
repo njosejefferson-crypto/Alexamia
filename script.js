@@ -1,16 +1,16 @@
 // ✏️ Edita aquí los textos de cada página (uno por foto, en orden)
 const recuerdos = [
-  { img: "images/foto1.jpg",  texto: "Así empezó todo: tú y yo, uno al lado del otro. Sin saberlo, ese día mi vida cambió para bien." },
-  { img: "images/foto2.jpg",  texto: "Hasta en la oscuridad, a tu lado todo brilla. Contigo cualquier lugar se vuelve nuestro." },
-  { img: "images/foto3.jpg",  texto: "Corazones por todos lados, porque contigo todo se siente así: lleno de cariño." },
-  { img: "images/foto4.jpg",  texto: "Cada partida, cada risa, cada momento juntos vale más que cualquier victoria." },
-  { img: "images/foto5.jpg",  texto: "Tú, yo y todo lo que hemos construido. Mi lugar favorito eres tú." },
-  { img: "images/foto6.jpg",  texto: "No importa dónde estemos, si estoy contigo ya estoy en casa." },
-  { img: "images/foto7.jpg",  texto: "Contigo hasta los días más simples se vuelven los mejores recuerdos." },
-  { img: "images/foto8.jpg",  texto: "Brillando juntos, como siempre. Eres mi mejor compañía." },
-  { img: "images/foto9.jpg",  texto: "Una más para la colección de los momentos que no quiero olvidar nunca." },
-  { img: "images/foto10.jpg", texto: "Así nos imagino: abrazados, felices y sin soltarnos jamás." },
-  { img: "images/foto11.jpg", texto: "Y así, juntitos de verdad. Te elijo hoy, mañana y siempre." }
+  { img: "foto1.jpg",  texto: "Así empezó todo: tú y yo, uno al lado del otro. Sin saberlo, ese día mi vida cambió para bien." },
+  { img: "foto2.jpg",  texto: "Hasta en la oscuridad, a tu lado todo brilla. Contigo cualquier lugar se vuelve nuestro." },
+  { img: "foto3.jpg",  texto: "Corazones por todos lados, porque contigo todo se siente así: lleno de cariño." },
+  { img: "foto4.jpg",  texto: "Cada partida, cada risa, cada momento juntos vale más que cualquier victoria." },
+  { img: "foto5.jpg",  texto: "Tú, yo y todo lo que hemos construido. Mi lugar favorito eres tú." },
+  { img: "foto6.jpg",  texto: "No importa dónde estemos, si estoy contigo ya estoy en casa." },
+  { img: "foto7.jpg",  texto: "Contigo hasta los días más simples se vuelven los mejores recuerdos." },
+  { img: "foto8.jpg",  texto: "Brillando juntos, como siempre. Eres mi mejor compañía." },
+  { img: "foto9.jpg",  texto: "Una más para la colección de los momentos que no quiero olvidar nunca." },
+  { img: "foto10.jpg", texto: "Así nos imagino: abrazados, felices y sin soltarnos jamás." },
+  { img: "foto11.jpg", texto: "Y así, juntitos de verdad. Te elijo hoy, mañana y siempre." }
 ];
 const mensajeFinal = "Gracias por cada momento, mi amor.<br>Te amo hasta la muerte. ♥";
 const titulo = "Los buenos momentos contigo <span>mi amor</span>";
